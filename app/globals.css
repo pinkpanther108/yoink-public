@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream: #FAF7F2;
+  --ink: #1A1A1A;
+  --navy: #1B2A4A;
+  --gold: #C4882A;
+  --card-bg: #FFFFFF;
+  --muted: #8A8A8A;
+  --border: rgba(27, 42, 74, 0.12);
+}
+
+@layer base {
+  body {
+    background-color: var(--cream);
+    color: var(--ink);
+  }
+}
+
+@layer utilities {
+  .text-gold {
+    color: var(--gold);
+  }
+  .text-navy {
+    color: var(--navy);
+  }
+  .bg-cream {
+    background-color: var(--cream);
+  }
+  .border-navy-faint {
+    border-color: rgba(27, 42, 74, 0.15);
+  }
+}
